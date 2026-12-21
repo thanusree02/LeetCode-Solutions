@@ -37,4 +37,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
+## Array
+|  |
+| ------- |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/thanusree02/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/thanusree02/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 <!---LeetCode Topics End-->
