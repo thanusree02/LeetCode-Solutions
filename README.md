@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0131-palindrome-partitioning](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/thanusree02/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Linked List
 |  |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0131-palindrome-partitioning](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0680-valid-palindrome-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
 |  |
@@ -95,4 +97,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
+## Backtracking
+|  |
+| ------- |
+| [0131-palindrome-partitioning](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 <!---LeetCode Topics End-->
