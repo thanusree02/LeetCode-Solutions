@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0802-find-eventual-safe-states](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
+| [0994-rotting-oranges](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
 | ------- |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0238-product-of-array-except-self](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/thanusree02/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/thanusree02/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Dynamic Programming
@@ -143,4 +145,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
