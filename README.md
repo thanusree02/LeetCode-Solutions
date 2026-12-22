@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
 | [0543-diameter-of-binary-tree](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0802-find-eventual-safe-states](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 ## Breadth-First Search
 |  |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0207-course-schedule](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0210-course-schedule-ii) |
+| [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0802-find-eventual-safe-states](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0802-find-eventual-safe-states) |
 ## Graph Theory
 |  |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0238-product-of-array-except-self](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/thanusree02/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/thanusree02/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Dynamic Programming
@@ -132,4 +135,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
+## Matrix
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
