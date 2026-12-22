@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0031-next-permutation) |
+| [0238-product-of-array-except-self](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/thanusree02/LeetCode-Solutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/thanusree02/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Dynamic Programming
@@ -105,4 +106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
