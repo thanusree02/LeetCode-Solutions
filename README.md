@@ -53,10 +53,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0147-insertion-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## Sorting
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
 ## Recursion
 |  |
 | ------- |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0031-next-permutation) |
+| [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0680-valid-palindrome-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/thanusree02/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Simulation
@@ -84,4 +87,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
