@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0031-next-permutation) |
 | [0148-sort-list](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0148-sort-list) |
+| [0151-reverse-words-in-a-string](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/thanusree02/LeetCode-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Simulation
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
+| [0151-reverse-words-in-a-string](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
 |  |
