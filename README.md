@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0031-next-permutation) |
+| [0046-permutations](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0238-product-of-array-except-self](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0695-max-area-of-island](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0994-rotting-oranges) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0131-palindrome-partitioning](https://github.com/thanusree02/LeetCode-Solutions/tree/master/0131-palindrome-partitioning) |
 ## Prefix Sum
 |  |
